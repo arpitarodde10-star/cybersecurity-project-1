@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Your Credentials</h2>
+<form method="post">
+  <input type="hidden" name="action" value="add">
+  <label>Title: <input name="title" required></label><br>
+  <label>Username: <input name="username" required></label><br>
+  <label>Password: <input name="password" required></label><br>
+  <button type="submit">Save</button>
+</form>
+
+<h3>Saved</h3>
+<table border="1" cellpadding="6">
+  <tr><th>Title</th><th>Username</th><th>Password</th></tr>
+  {% for c in creds %}
+    <tr>
+      <td>{{ c.title }}</td>
+      <td>{{ c.username }}</td>
+      <td>{{ c.password }}</td>
+    </tr>
+  {% endfor %}
+</table>
+
+<p><a href="{{ url_for('logout') }}">Logout</a></p>
+{% endblock %}

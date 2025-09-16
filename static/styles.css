@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 2rem; }
+input { padding: 6px; margin: 6px 0; }
+button { padding: 8px 12px; }
+.error { color: #fff; background: #d9534f; padding: 6px; margin-bottom: 6px; }
+.success { color: #155724; background: #d4edda; padding: 6px; margin-bottom: 6px; }
+table { margin-top: 12px; border-collapse: collapse; }
